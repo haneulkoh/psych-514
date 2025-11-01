@@ -1,0 +1,15 @@
+Chris Rorden's dcm2niiX version v1.0.20250505  GCC14.3.0 x86-64 (64-bit Linux)
+Found 176 DICOM file(s)
+Convert 176 DICOM as /home/haneulk/nobackup/archive/TestExperiment/sub-fruit/anat/sub-Fruit_ses-first_T1wd (224x256x176x1)
+Compress: "/usr/bin/pigz" -b 960 --no-time -n -f -6 "/home/haneulk/nobackup/archive/TestExperiment/sub-fruit/anat/sub-Fruit_ses-first_T1wd.nii"
+Conversion required 0.743053 seconds (0.298364 for core code).
+Chris Rorden's dcm2niiX version v1.0.20250505  GCC14.3.0 x86-64 (64-bit Linux)
+Found 30 DICOM file(s)
+Convert 30 DICOM as /home/haneulk/nobackup/archive/TestExperiment/sub-fruit/anat/sub-Fruit_ses-first_T2wd (384x384x30x1)
+Compress: "/usr/bin/pigz" -b 960 --no-time -n -f -6 "/home/haneulk/nobackup/archive/TestExperiment/sub-fruit/anat/sub-Fruit_ses-first_T2wd.nii"
+Conversion required 1.044581 seconds (0.077758 for core code).
+Chris Rorden's dcm2niiX version v1.0.20250505  GCC14.3.0 x86-64 (64-bit Linux)
+Found 65 DICOM file(s)
+Convert 65 DICOM as /home/haneulk/nobackup/archive/TestExperiment/sub-fruit/dwi/sub-Fruit_ses-first_dwid (128x128x64x65)
+Compress: "/usr/bin/pigz" -b 960 --no-time -n -f -6 "/home/haneulk/nobackup/archive/TestExperiment/sub-fruit/dwi/sub-Fruit_ses-first_dwid.nii"
+Conversion required 1.350187 seconds (0.382794 for core code).
